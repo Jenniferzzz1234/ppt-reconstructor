@@ -1,0 +1,11 @@
+.venv/
+node_modules/
+__pycache__/
+.DS_Store
+.env*
+*.pptx
+*.pdf
+*.skill
+dist/
+outputs/
+*.ocr.json

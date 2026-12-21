@@ -1,0 +1,6 @@
+python-pptx==1.0.2
+Pillow>=10
+openpyxl>=3.1
+lxml>=5
+XlsxWriter>=3
+pypdfium2>=4

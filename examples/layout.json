@@ -1,0 +1,13 @@
+{
+ "font":"Arial",
+ "pages":[{"width":960,"source":"original.png","reviewed":true,"background":"F6F5EF","objects":[
+ {"kind":"text","name":"Section","box":[46,30,540,28],"size":15,"color":"106456","text":"FIELD NOTES    /    01                                        DEMO DATA"},
+ {"kind":"text","name":"Heading","box":[44,74,890,63],"size":43,"color":"142F32","text":"Where the 100 observations came from"},
+ {"kind":"shape","name":"Data panel","box":[46,169,352,316],"color":"123F40","radius":16},
+ {"kind":"donut","name":"Observations by site","box":[102,190,240,240],"labels":["Lake","Hill","Grove"],"values":[50,30,20],"colors":["7CE4B7","FAD575","F28A69"],"total":100,"hole":73},
+ {"kind":"text","name":"Total","box":[152,278,140,63],"size":48,"color":"FFFFFF","align":"center","text":"100"},
+ {"kind":"text","name":"Caption","box":[46,430,352,31],"size":17,"align":"center","text":"Observations by site","color":"FFFFFF"},
+ {"kind":"table","name":"Site breakdown","box":[445,190,466,224],"columns":[230,130,106],"heights":[56,56,56,56],"rows":[["Site","Count","Share"],["Lake","50","50%"],["Hill","30","30%"],["Grove","20","20%"]],"size":19,"header":"123F40","stripe":"EDF1EA","color":"123F40","cells":{"1,0":{"fill":"7CE4B7"},"2,0":{"fill":"FAD575"},"3,0":{"fill":"F28A69"}}},
+ {"kind":"text","name":"Source","box":[445,440,470,32],"size":15,"bold":false,"text":"Illustrative sample  /  Three locations","color":"526966"}
+ ]}]
+}
